@@ -11,6 +11,8 @@ rem el comando wmplayer.exe
 
 rem limpia la terminal
 cls
+
+rem inicializa la variable que contiene la extencion mp3, mp4 etc.
 set extencion=
 rem asigna extencion de los archivos de audio
 set /P extencion="Define la extencion por ejemplo mp3, mp4, wav, wmv: "
@@ -56,7 +58,6 @@ if  [%nombre%] == [] (
 		rem termina el script
 		exit 
 	)
-	rem pause > nul
 )
 
 
@@ -91,7 +92,7 @@ if  %opcion%==4 (
  	)
 
 
-
+rem  funcion que visualiza los archivos que existen
 :mostrarLista
 cls
 echo Lista de temas:
